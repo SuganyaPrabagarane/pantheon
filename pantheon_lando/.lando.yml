@@ -1,0 +1,6 @@
+name: suganya-d10live
+recipe: pantheon
+config:
+  framework: drupal8
+  site: suganya-d10live
+  id: a2599871-5fc6-4c6a-8599-6b3dad5d4b3e
